@@ -43,13 +43,13 @@ public:
 		virtual const char*	what( void ) const throw();
 	};
 
-	Bureaucrat( std::string const & name, uint grade );
+	Bureaucrat( std::string const & name, unsigned int grade );
 	Bureaucrat( Bureaucrat const & src );
 	~Bureaucrat( void );
 	Bureaucrat &	operator = ( Bureaucrat const & rhs );
 
 	std::string		getName( void ) const;
-	uint			getGrade( void ) const;
+	unsigned int			getGrade( void ) const;
 
 	void			incGrade( void );
 	void			decGrade( void );
@@ -61,7 +61,7 @@ private:
 	Bureaucrat( void );
 
 	std::string const	name;
-	uint				grade;
+	unsigned int				grade;
 
 };
 

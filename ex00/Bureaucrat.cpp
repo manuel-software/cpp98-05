@@ -26,7 +26,7 @@ const char*	Bureaucrat::GradeTooLowException::what( void ) const throw()
 /* Constructors */
 Bureaucrat::Bureaucrat( void ) { /* no-op */ }
 
-Bureaucrat::Bureaucrat( std::string const & name, uint grade ) : name(name)
+Bureaucrat::Bureaucrat( std::string const & name, unsigned int grade ) : name(name)
 {
 	if (grade > GRADE_MIN)
 		throw Bureaucrat::GradeTooLowException();
@@ -52,7 +52,7 @@ Bureaucrat &	Bureaucrat::operator = ( Bureaucrat const & rhs )
 	return *this;
 }
 
-uint	Bureaucrat::getGrade( void ) const { return grade; }
+unsigned int	Bureaucrat::getGrade( void ) const { return grade; }
 std::string	Bureaucrat::getName( void ) const { return name; }
 
 void	Bureaucrat::incGrade( void )

@@ -36,8 +36,8 @@ public:
 	};
 
 	Form( std::string const	& name,
-		  uint const & gradeSign,
-		  uint const & gradeExecute );
+		  unsigned int const & gradeSign,
+		  unsigned int const & gradeExecute );
 
 	Form( Form const & src );
 	~Form( void );
@@ -45,8 +45,8 @@ public:
 
 	std::string	getName( void ) const;
 	bool		getSigned( void ) const;
-	uint		getGradeSign( void ) const;
-	uint		getGradeExecute( void ) const;
+	unsigned int		getGradeSign( void ) const;
+	unsigned int		getGradeExecute( void ) const;
 
 	void		beSigned(Bureaucrat bureaucrat);
 
@@ -56,8 +56,8 @@ private:
 
 	std::string const	name;
 	bool				isSigned;
-	uint const			gradeSign;
-	uint const			gradeExecute;
+	unsigned int const			gradeSign;
+	unsigned int const			gradeExecute;
 
 };
 

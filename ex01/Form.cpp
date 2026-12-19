@@ -27,8 +27,8 @@ const char*	Form::GradeTooLowException::what( void ) const throw()
 Form::Form( void ) : gradeSign(GRADE_MIN), gradeExecute(GRADE_MIN) { /* no-op */ }
 
 Form::Form( std::string const & name,
-			uint const & gradeSign,
-			uint const & gradeExecute ) :
+			unsigned int const & gradeSign,
+			unsigned int const & gradeExecute ) :
 			name(name),
 			isSigned(false),
 			gradeSign(gradeSign),
@@ -63,8 +63,8 @@ Form &	Form::operator = ( Form const & rhs )
 /* Getters */
 std::string	Form::getName( void ) const { return name; }
 bool	Form::getSigned( void ) const { return isSigned; }
-uint	Form::getGradeSign( void ) const { return gradeSign; }
-uint	Form::getGradeExecute( void ) const { return gradeExecute; }
+unsigned int	Form::getGradeSign( void ) const { return gradeSign; }
+unsigned int	Form::getGradeExecute( void ) const { return gradeExecute; }
 
 void	Form::beSigned(Bureaucrat bureaucrat) {
 	if (bureaucrat.getGrade() > gradeSign)
