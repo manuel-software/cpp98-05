@@ -1,36 +1,12 @@
-# Prerequisites
-*.d
-
-# Compiled Object files
-*.slo
-*.lo
+# build outputs
 *.o
-*.obj
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
-
-# ex02 files
-ex02/*_shrubbery
-ex03/*_shrubbery
+obj/
+ex00/a.out
+ex01/a.out
+ex02/a.out
+ex03/a.out
+ex*/*.replace
+ex*/*_shrubbery
+.DS_Store
+.vscode/
+*.pdf
