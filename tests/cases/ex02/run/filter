@@ -1,0 +1,2 @@
+s/^.* has been robotomized successfully\.$/(robotomy result: random)/
+s/^Robotomization failed on .*/(robotomy result: random)/
